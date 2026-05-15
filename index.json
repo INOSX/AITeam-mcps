@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "mcps": [
+    {
+      "id": "stripe",
+      "displayName": "Stripe",
+      "description": "Public Stripe MCP server. Lets agents query customers, payments, subscriptions, invoices, products and prices using your Stripe API key.",
+      "transport": "http",
+      "url": "https://mcp.stripe.com",
+      "authKey": "STRIPE_API_KEY",
+      "authScheme": "bearer",
+      "icon": "💳",
+      "tags": ["payments", "billing", "saas"],
+      "homepage": "https://stripe.com/docs/mcp"
+    },
+    {
+      "id": "filesystem",
+      "displayName": "Filesystem",
+      "description": "Read and write files within a path the user pre-authorises. Standard MCP reference server, runs locally over stdio.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "icon": "📁",
+      "tags": ["files", "local"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+    },
+    {
+      "id": "github",
+      "displayName": "GitHub",
+      "description": "List repos, read code, search issues, open PRs, comment on issues. Uses your personal access token.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "envKeys": ["GITHUB_PERSONAL_ACCESS_TOKEN"],
+      "icon": "🐙",
+      "tags": ["dev", "code", "git"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/github"
+    },
+    {
+      "id": "slack",
+      "displayName": "Slack",
+      "description": "Send messages, list channels, search history, manage threads. Needs a bot token and team id from your Slack workspace.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-slack"],
+      "envKeys": ["SLACK_BOT_TOKEN", "SLACK_TEAM_ID"],
+      "icon": "💬",
+      "tags": ["chat", "team"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack"
+    },
+    {
+      "id": "postgres",
+      "displayName": "Postgres",
+      "description": "Read-only SQL queries against a Postgres connection string. Useful for analytics agents.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres"],
+      "envKeys": ["DATABASE_URL"],
+      "icon": "🐘",
+      "tags": ["database", "sql", "analytics"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres"
+    },
+    {
+      "id": "fetch",
+      "displayName": "Fetch (HTTP)",
+      "description": "Generic HTTP fetch tool. Lets agents read arbitrary URLs and parse the response. No credentials required.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-fetch"],
+      "icon": "🌐",
+      "tags": ["http", "web", "scraping"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch"
+    },
+    {
+      "id": "memory",
+      "displayName": "Memory KV",
+      "description": "Persistent key-value memory across sessions. Separate from AITEAM-X's own .memory/ store — useful when the agent needs a scratchpad shared with other MCP clients.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
+      "icon": "🧠",
+      "tags": ["memory", "kv"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+    },
+    {
+      "id": "sequential-thinking",
+      "displayName": "Sequential Thinking",
+      "description": "Structured chain-of-thought tool. Encourages the model to break a task into steps and revise as it goes.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+      "icon": "🔗",
+      "tags": ["reasoning", "thinking"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+    }
+  ]
+}
