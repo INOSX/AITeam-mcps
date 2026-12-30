@@ -92,6 +92,16 @@
       "icon": "🔗",
       "tags": ["reasoning", "thinking"],
       "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+    },
+    {
+      "id": "altworthy",
+      "displayName": "Altworthy",
+      "description": "Find alternatives to Big Tech apps and check who owns them. Compare up to four products using dated sources. Lookups are free. Submissions and corrections require OAuth.",
+      "transport": "http",
+      "url": "https://altworthy.com/mcp",
+      "icon": "🔎",
+      "tags": ["software", "alternatives", "ownership", "research"],
+      "homepage": "https://altworthy.com/agents"
     }
   ]
 }
